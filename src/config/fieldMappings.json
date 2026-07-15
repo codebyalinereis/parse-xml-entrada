@@ -1,0 +1,90 @@
+{
+  "protocolo": {
+    "sourcePath": "nfeProc.protNFe.infProt",
+    "targetTable": "nfe_protocolo",
+    "fields": {
+      "nProt":    { "column": "nProt",    "type": "string",   "description": "Numero do protocolo" },
+      "digVal":   { "column": "digVal",   "type": "string",   "description": "Digest value" },
+      "dhRecbto": { "column": "dhRecbto", "type": "datetime", "description": "Data/hora recebimento" },
+      "chNFe":    { "column": "chNFe",    "type": "string",   "description": "Chave de acesso NF-e" },
+      "xMotivo":  { "column": "xMotivo",  "type": "string",   "description": "Motivo" },
+      "cStat":    { "column": "cStat",    "type": "string",   "description": "Codigo status" }
+    }
+  },
+  "ide": {
+    "sourcePath": "nfeProc.NFe.infNFe.ide",
+    "targetTable": "nfe_headers",
+    "fields": {
+      "dhEmi":       { "column": "dhEmi",       "type": "datetime", "description": "Data/hora emissao" },
+      "dhSaiEnt":    { "column": "dhSaiEnt",    "type": "datetime", "description": "Data/hora saida/entrada" },
+      "nNF":         { "column": "nNF",         "type": "string",   "description": "Numero NF" },
+      "tpNF":        { "column": "tpNF",        "type": "integer",  "description": "Tipo NF (0=entrada,1=saida)" },
+      "natOp":       { "column": "natOp",       "type": "string",   "description": "Natureza operacao" },
+      "serie":       { "column": "serie",       "type": "string",   "description": "Serie" },
+      "cNF":         { "column": "cNF",         "type": "string",   "description": "Codigo numerico" },
+      "mod":         { "column": "mod",         "type": "string",   "description": "Modelo (55=NF-e)" },
+      "tpAmb":       { "column": "tpAmb",       "type": "integer",  "description": "Ambiente (1=prod,2=hom)" },
+      "finNFe":      { "column": "finNFe",      "type": "integer",  "description": "Finalidade" },
+      "verProc":     { "column": "verProc",     "type": "string",   "description": "Versao processo" },
+      "tpEmis":      { "column": "tpEmis",      "type": "integer",  "description": "Tipo emissao" },
+      "cUF":         { "column": "cUF",         "type": "string",   "description": "Codigo UF" },
+      "cMunFG":      { "column": "cMunFG",      "type": "string",   "description": "Codigo municipio FG" },
+      "procEmi":     { "column": "procEmi",     "type": "integer",  "description": "Processo emissao" },
+      "indPres":     { "column": "indPres",     "type": "integer",  "description": "Presenca" },
+      "indFinal":    { "column": "indFinal",    "type": "integer",  "description": "Consumidor final" },
+      "indIntermed": { "column": "indIntermed", "type": "integer",  "description": "Intermediador" },
+      "tpImp":       { "column": "tpImp",       "type": "integer",  "description": "Impressao" },
+      "idDest":      { "column": "idDest",      "type": "integer",  "description": "Destino operacao" },
+      "cDV":         { "column": "cDV",         "type": "string",   "description": "Digito verificador" }
+    }
+  },
+  "emit": {
+    "sourcePath": "nfeProc.NFe.infNFe.emit",
+    "targetTable": "nfe_emit",
+    "fields": {
+      "CNPJ":   { "column": "CNPJ",   "type": "string", "description": "CNPJ emitente" },
+      "CPF":    { "column": "CPF",    "type": "string", "description": "CPF emitente" },
+      "xNome":  { "column": "xNome",  "type": "string", "description": "Razao social" },
+      "xFant":  { "column": "xFant",  "type": "string", "description": "Nome fantasia" },
+      "IE":     { "column": "IE",     "type": "string", "description": "Inscricao estadual" },
+      "IM":     { "column": "IM",     "type": "string", "description": "Inscricao municipal" },
+      "CNAE":   { "column": "CNAE",   "type": "string", "description": "CNAE" },
+      "CRT":    { "column": "CRT",    "type": "integer", "description": "CRT" }
+    }
+  },
+  "dest": {
+    "sourcePath": "nfeProc.NFe.infNFe.dest",
+    "targetTable": "nfe_dest",
+    "fields": {
+      "CNPJ":        { "column": "CNPJ",        "type": "string", "description": "CNPJ destinatario" },
+      "CPF":         { "column": "CPF",         "type": "string", "description": "CPF destinatario" },
+      "idEstrangeiro":{ "column": "idEstrangeiro","type": "string", "description": "ID estrangeiro" },
+      "xNome":       { "column": "xNome",       "type": "string", "description": "Razao social" },
+      "indIEDest":   { "column": "indIEDest",   "type": "integer", "description": "IE destinatario" },
+      "IE":          { "column": "IE",          "type": "string", "description": "Inscricao estadual" }
+    }
+  },
+  "items": {
+    "sourcePath": "nfeProc.NFe.infNFe.det",
+    "targetTable": "nfe_items",
+    "isArray": true,
+    "itemKey": "nItem",
+    "fields": {
+      "prod.cProd":   { "column": "cProd",   "type": "string",  "description": "Codigo produto" },
+      "prod.xProd":   { "column": "xProd",   "type": "string",  "description": "Descricao produto" },
+      "prod.cEAN":    { "column": "cEAN",    "type": "string",  "description": "EAN comercial" },
+      "prod.NCM":     { "column": "NCM",     "type": "string",  "description": "NCM" },
+      "prod.CEST":    { "column": "CEST",    "type": "string",  "description": "CEST" },
+      "prod.CFOP":    { "column": "CFOP",    "type": "string",  "description": "CFOP" },
+      "prod.uCom":    { "column": "uCom",    "type": "string",  "description": "Unidade comercial" },
+      "prod.qCom":    { "column": "qCom",    "type": "decimal", "description": "Quantidade comercial" },
+      "prod.vUnCom":  { "column": "vUnCom",  "type": "decimal", "description": "Valor unitario comercial" },
+      "prod.vProd":   { "column": "vProd",   "type": "decimal", "description": "Valor total produto" },
+      "prod.cEANTrib":{ "column": "cEANTrib","type": "string",  "description": "EAN tributavel" },
+      "prod.uTrib":   { "column": "uTrib",   "type": "string",  "description": "Unidade tributavel" },
+      "prod.qTrib":   { "column": "qTrib",   "type": "decimal", "description": "Quantidade tributavel" },
+      "prod.vUnTrib": { "column": "vUnTrib", "type": "decimal", "description": "Valor unitario tributavel" },
+      "prod.indTot":  { "column": "indTot",  "type": "integer", "description": "Indicador total" }
+    }
+  }
+}

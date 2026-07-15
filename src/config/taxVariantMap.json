@@ -1,0 +1,144 @@
+{
+  "ICMS": {
+    "variants": {
+      "ICMS00": {
+        "description": "Tributada integralmente",
+        "fields": ["orig", "CST", "modBC", "vBC", "pICMS", "vICMS"]
+      },
+      "ICMS10": {
+        "description": "Tributada com cobranca de ICMS por substituicao tributaria",
+        "fields": ["orig", "CST", "modBC", "vBC", "pICMS", "vICMS", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "vFCPST", "pFCPST", "vFCP"]
+      },
+      "ICMS20": {
+        "description": "Tributacao com reducao de BC",
+        "fields": ["orig", "CST", "modBC", "pRedBC", "vBC", "pICMS", "vICMS", "vFCP", "pFCP"]
+      },
+      "ICMS30": {
+        "description": "Isenta ou nao tributada com cobranca ICMS ST",
+        "fields": ["orig", "CST", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "vICMSDeson", "motDesICMS", "vFCPST", "pFCPST", "vFCP"]
+      },
+      "ICMS40": {
+        "description": "Isenta, nao tributada ou suspensa",
+        "fields": ["orig", "CST", "vICMS", "vICMSDeson", "motDesICMS"]
+      },
+      "ICMS41": {
+        "description": "Nao tributada diferimento",
+        "fields": ["orig", "CST", "vICMSDeson", "motDesICMS"]
+      },
+      "ICMS50": {
+        "description": "ICMS cobrado por substituicao - ST retido",
+        "fields": ["orig", "CST"]
+      },
+      "ICMS51": {
+        "description": "Diferimento",
+        "fields": ["orig", "CST", "modBC", "pRedBC", "vBC", "pICMS", "vICMS", "vFCP", "pFCP"]
+      },
+      "ICMS60": {
+        "description": "ICMS cobrado por substituicao tributaria (ST sem retencao)",
+        "fields": ["orig", "CST", "vBCST", "vST", "pST", "vFCPST", "pFCPST"]
+      },
+      "ICMS70": {
+        "description": "Com reducao BC e cobranca ICMS ST",
+        "fields": ["orig", "CST", "modBC", "pRedBC", "vBC", "pICMS", "vICMS", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "vFCPST", "pFCPST", "vFCP", "pFCP"]
+      },
+      "ICMS90": {
+        "description": "Outras (regimes especiais)",
+        "fields": ["orig", "CST", "modBC", "vBC", "pRedBC", "pICMS", "vICMS", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "vFCP", "pFCP", "vFCPST", "pFCPST"]
+      },
+      "ICMSPart": {
+        "description": "Partilha do ICMS",
+        "fields": ["orig", "CST", "modBC", "vBC", "pRedBC", "pICMS", "vICMS", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "pBCOp", "pBCST", "vFCP", "pFCP"]
+      },
+      "ICMSSN101": {
+        "description": "CSOSN 101 - Simples Nacional tributada com permissao credito",
+        "fields": ["orig", "CSOSN", "pCredSN", "vCredICMSSN"]
+      },
+      "ICMSSN102": {
+        "description": "CSOSN 102 - Simples Nacional isenta",
+        "fields": ["orig", "CSOSN"]
+      },
+      "ICMSSN201": {
+        "description": "CSOSN 201 - Simples Nacional com permissao credito e ST",
+        "fields": ["orig", "CSOSN", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "pCredSN", "vCredICMSSN", "vFCPST", "pFCPST"]
+      },
+      "ICMSSN202": {
+        "description": "CSOSN 202 - Simples Nacional isenta com ST",
+        "fields": ["orig", "CSOSN", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "vFCPST", "pFCPST"]
+      },
+      "ICMSSN500": {
+        "description": "CSOSN 500 - Simples Nacional ICMS ST pago antecipadamente",
+        "fields": ["orig", "CSOSN", "vBCSTRet", "pST", "vICMSSTRet", "vFCPSTRet", "pFCPSTRet"]
+      },
+      "ICMSSN900": {
+        "description": "CSOSN 900 - Simples Nacional com ST ou sem ST",
+        "fields": ["orig", "CSOSN", "modBC", "vBC", "pRedBC", "pICMS", "vICMS", "modBCST", "pMVAST", "pRedBCST", "vBCST", "pST", "vST", "pCredSN", "vCredICMSSN", "vFCP", "pFCP", "vFCPST", "pFCPST"]
+      }
+    }
+  },
+  "IPI": {
+    "variants": {
+      "IPITrib": {
+        "description": "IPI tributado",
+        "fields": ["CST", "cEnq", "vBC", "pIPI", "qUnid", "vUnid", "vIPI"]
+      },
+      "IPINT": {
+        "description": "IPI nao tributado",
+        "fields": ["CST", "cEnq"]
+      }
+    }
+  },
+  "PIS": {
+    "variants": {
+      "PISAliq": {
+        "description": "PIS aliquota",
+        "fields": ["CST", "vBC", "pPIS", "vPIS"]
+      },
+      "PISQtde": {
+        "description": "PIS quantidade",
+        "fields": ["CST", "qBCProd", "vAliqProd", "vPIS"]
+      },
+      "PISNT": {
+        "description": "PIS nao tributado",
+        "fields": ["CST"]
+      },
+      "PISOutr": {
+        "description": "PIS outras operacoes",
+        "fields": ["CST", "vBC", "pPIS", "qBCProd", "vAliqProd", "vPIS"]
+      }
+    }
+  },
+  "COFINS": {
+    "variants": {
+      "COFINSAliq": {
+        "description": "COFINS aliquota",
+        "fields": ["CST", "vBC", "pCOFINS", "vCOFINS"]
+      },
+      "COFINSQtde": {
+        "description": "COFINS quantidade",
+        "fields": ["CST", "qBCProd", "vAliqProd", "vCOFINS"]
+      },
+      "COFINSNT": {
+        "description": "COFINS nao tributado",
+        "fields": ["CST"]
+      },
+      "COFINSOutr": {
+        "description": "COFINS outras operacoes",
+        "fields": ["CST", "vBC", "pCOFINS", "qBCProd", "vAliqProd", "vCOFINS"]
+      }
+    }
+  },
+  "IBSCBS": {
+    "description": "IBS/CBS - Reforma tributaria (Lei Complementar 214/2025)",
+    "variants": {
+      "IBSCBS": {
+        "description": "Grupo unico com nested gIBSCBS",
+        "fields": ["CST", "cClassTrib", "vIBS", "vBC", "pCBS", "vCBS", "pIBSUF", "vIBSUF", "pIBSMun", "vIBSMun", "pRedAliq", "pAliqEfet"],
+        "nestedGroups": {
+          "gCBS": ["pCBS", "vCBS", "vDevTrib", "vCredPres", "vCredPresCondSus", "vDif", "gRed(pRedAliq,pAliqEfet)"],
+          "gIBSUF": ["pIBSUF", "vIBSUF", "vDevTrib", "vCredPres", "vCredPresCondSus", "vDif", "gRed(pRedAliq,pAliqEfet)"],
+          "gIBSMun": ["pIBSMun", "vIBSMun", "vDevTrib", "vCredPres", "vCredPresCondSus", "vDif", "gRed(pRedAliq,pAliqEfet)"]
+        }
+      }
+    }
+  }
+}

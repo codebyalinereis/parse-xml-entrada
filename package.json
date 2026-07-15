@@ -1,0 +1,32 @@
+{
+  "name": "parse-xml-entrada",
+  "version": "1.0.0",
+  "description": "Parser de alta performance para XML de NF-e entrada - substitui Pentaho",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "server": "node src/server.js",
+    "test-single": "node src/index.js --file ./NFE-31260602089969001340550010006357011577151513.xml --dry-run",
+    "db:migrate": "node -e \"require('./src/db/connection').getKnex().migrate.latest()\"",
+    "db:rollback": "node -e \"require('./src/db/connection').getKnex().migrate.rollback()\""
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7",
+    "fast-glob": "^3.3.2",
+    "fast-xml-parser": "^4.5.1",
+    "fastify": "^5.10.0",
+    "knex": "^3.1.0",
+    "p-limit": "^4.0.0",
+    "pg": "^8.13.1",
+    "pino": "^9.5.0",
+    "pino-pretty": "^13.0.0",
+    "piscina": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "AUDITTI",
+  "license": "UNLICENSED",
+  "type": "commonjs"
+}
